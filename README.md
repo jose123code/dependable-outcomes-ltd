@@ -1,2 +1,2 @@
-# dependable-outcomes-ltd
+# dependable outcomes ltd Silver/Basic
 public
